@@ -70,7 +70,7 @@ services:
   # https://hub.docker.com/r/nginxproxy/acme-companion
   companion:
     # https://hub.docker.com/r/nginxproxy/acme-companion/tags
-    image: nginxproxy/acme-companion:2.8.2
+    image: nginxproxy/acme-companion:2.8.3
 
     # https://www.baeldung.com/ops/docker-compose-restart-policies
     restart: always
